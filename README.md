@@ -3,7 +3,7 @@
 ## Citation
 Cite this repository: DOI (will be updated after the repo is archived on Zenodo)
 
-Supplement for: "Early-life environmental conditions shape demographic responses to climate change in male Antarctic fur seals" by Anneke J. Paijmans (a.paijmans@uni-bielefeld.de), Jaume Forcada and Joseph I. Hoffman, *Proceedings of the Royal Society B: Biological Sciences*, <https://doi.org/10.1098/rspb.2026.3111>.
+Supplement for: "Early-life environmental conditions shape demographic responses to climate change in male Antarctic fur seals" by Anneke J. Paijmans, Jaume Forcada and Joseph I. Hoffman, *Proceedings of the Royal Society B: Biological Sciences*, <https://doi.org/10.1098/rspb.2026.3111>.
 
 ## Overview contents:
 1. Workflow
